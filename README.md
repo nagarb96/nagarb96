@@ -97,7 +97,7 @@ Auto-slide + fade effect.
 ---
 
 ## 📄 Resume
-👉 Download Resume: *([Resume](https://drive.google.com/file/d/1gQ3oblHcO7-sKvYOuPGQSr8VIEP5qgk_/view?usp=drive_link))*
+👉 Download Resume: *([Resume](https://drive.google.com/file/d/1wqdbQolrkBRBcreySqUp1imqc0rZMDWh/view?usp=sharing))*
 
 ---
 
