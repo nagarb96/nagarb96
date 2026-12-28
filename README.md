@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Brijesh Nagar</h1>
-<h3 align="center">Frontend Developer | WordPress Specialist | Digital Marketing Professional</h3>
+<h3 align="center">Web Developer | HTML5, CSS3, JavaScript, WordPress | 25+ Websites Built</h3>
 
 <p align="center">
   <a href="mailto:nagarb96@gmail.com">📧 Email</a> •
@@ -10,8 +10,7 @@
 ---
 
 ## 🚀 About Me
-Frontend Developer from Delhi, passionate about creating responsive, user-friendly websites using **HTML, CSS, JavaScript, Bootstrap & WordPress**.  
-Currently improving my JavaScript & React skills and building real projects to strengthen my portfolio.
+Web Developer based in Delhi NCR with 3+ years of experience building websites and landing pages, including 25+ WordPress websites. I build responsive layouts and custom HTML, CSS and JavaScript components, and work with PHP and MySQL for form handling and database-driven features. My recent projects include a REST API-based User Management Dashboard, an Expense Tracker App, a School Admission Form System and an Admin Panel. Alongside development, I support SEO and digital marketing activities. Open to Junior Web Developer and Frontend Developer opportunities.
 
 ---
 
@@ -51,36 +50,31 @@ Auto-slide + fade effect.
 ---
 ## 💼 Work Experience
 
-### 📌 Digital Marketing – Clear Click Concept  
-**May 2023 – Present | Noida, UP**  
-- Designed social media graphics, logos, and creative posts using Canva  
-- Developed websites using HTML5, CSS3, Bootstrap, JavaScript, PHP & MySQL  
-- Created front-end UI and managed basic backend connectivity  
-- Worked on digital marketing creatives and web optimization  
+### Digital Marketing Specialist – Website Development  
+**Clear Click Concepts | May 2023 – Present | Noida, Uttar Pradesh**
+
+- Built and customized 25+ WordPress websites and landing pages using WordPress and Elementor.
+- Developed Squarespace websites and customized layouts, sections and content according to project requirements.
+- Created custom HTML5, CSS3 and JavaScript UI components and integrated them into WordPress pages.
+- Built responsive layouts that work across desktop, tablet and mobile screens using Flexbox, CSS Grid and media queries.
+- Implemented JavaScript functionality for website interactions, including DOM manipulation and event handling.
+- Supported on-page SEO and digital marketing activities alongside website development work.
 
 ---
 
-### 📌 Data Analyst – Tranistics Data & Technologies Pvt. Ltd.  
-**Apr 2022 – May 2023 | Noida, UP**  
-- Analyzed and entered customer data into an internal company software  
-- Verified missing or unreadable information from PDF documents  
-- Ensured accuracy and quality of all data entries  
+### Data Analyst  
+**Tranistics Data & Technologies Pvt. Ltd. | Apr 2022 – May 2023 | Noida, Uttar Pradesh**
 
----
+- Analyzed and processed customer data using internal company software.
+- Verified customer information from PDF documents and corrected missing or unreadable details.
+- Maintained accurate and organized data records while meeting daily work requirements.
 
-### 📌 Accountant – H.S Associate  
-**Oct 2021 – Apr 2022 | Noida, UP**  
-- Managed billing, invoice entry and financial records  
-- Ensured proper documentation of electric shop product accounts  
-- Maintained accuracy in daily bookkeeping  
+### Accountant  
+**H.S Associate | Oct 2021 – Apr 2022 | Noida, Uttar Pradesh**
 
----
-
-### 📌 Customer Support – Philips Qdigi  
-**Feb 2018 – Oct 2018 | Noida, UP**  
-- Provided customer support for Philips home appliance products  
-- Helped customers with usage tips and issue resolution  
-- Coordinated with vendors and service teams for quick solutions  
+- Managed billing, invoice entries and daily financial records.
+- Maintained documentation for electric shop product accounts.
+- Ensured accuracy in bookkeeping and routine accounting records.
 
 ---
 
@@ -97,17 +91,20 @@ Auto-slide + fade effect.
 ---
 
 ## 📄 Resume
-👉 Download Resume: *([Resume](https://drive.google.com/file/d/1wqdbQolrkBRBcreySqUp1imqc0rZMDWh/view?usp=sharing))*
+
+👉 [Download Resume (PDF)](https://nagarb96.github.io/MyProjects/Brijesh-Nagar-Resume.pdf)
 
 ---
 
 ## 🎯 Interests
-- Frontend Development  
-- JavaScript Projects  
-- UI/UX  
-- WordPress  
-- SEO & Digital Marketing  
+
+- Web Development
+- WordPress Development
+- Frontend Development
+- JavaScript Projects
+- Responsive Web Design
+- REST API Integration
 
 ---
 
-⭐ *Thanks for visiting my profile! Connect with me for collaborations and projects.*  
+⭐ *Thanks for visiting my profile!*
