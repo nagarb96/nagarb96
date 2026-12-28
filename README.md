@@ -81,11 +81,11 @@ Auto-slide + fade effect.
 ## 📊 GitHub Stats
 <div align="center">
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=nagarb96&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
+  <img src="https://github-stats-extended.vercel.app/api?username=nagarb96&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nagarb96&layout=compact&theme=tokyonight" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=nagarb96&layout=compact&theme=tokyonight" />
 </p>
 </div>
 ---
